@@ -1,0 +1,17 @@
+body {
+    font-family: tahoma, sans-serif;
+    background: #fff8ef;
+    margin: 0px;
+    color: black;
+}
+header {
+    background: #513323;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: lightgreen;
+    text-decoration: none;
+    margin: 10px;
+}

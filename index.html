@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR_CAFE</title>
+    <link rel="stylesheet" href="styleH.css">
+</head>
+<body>
+    <header>
+        <h1>☕ AR CAFE</h1>
+        <nav>
+            <a href="#home">خانه</a>
+            <br>
+            <a href="#menu">منو</a>
+            <br>
+            <a href="#cart">ثبد خرید</a>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <h2>به AR CAFE خوش امدید</h2>
+            <p>طمع خوب لحضه های زیبا</p>
+            <a href="#menu" class="main-button">دیدن منو</a>
+        </section>
+        <section id="menu">
+            <h2>منوی کافه</h2>
+            <div class="products">
+                <div class="item">
+                    <h3>قهوه</h3>
+                    <p>70000 تومان</p>
+                    <button class="add" data-name="قهوه" data-price="70000">افزودن به سبد</button>
+                    <br>
+                    <h3>کیک شکلاتی</h3>
+                    <p>120000 تومان</p>
+                    <button class="add" data-name="کیک شکلاتی" data-price="120000">افزودن به سبد</button>
+                </div>
+            </div>
+        </section>
+        <section id="cart">
+            <h2>🛒 سبد خرید</h2>
+            <p>تعداد محصولات:<span id="count">0</span></p>
+            <ul id="cart-items"></ul>
+            <h3>مجموع: <span id="total">۰</span> تومان</h3>
+        </section>
+    </main>
+    <footer>
+        <p>AR CAFE @ 2026</p>
+    </footer>
+    <script src="Script.js"></script>
+</body>
+</html>
